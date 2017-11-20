@@ -1,1 +1,8 @@
-Welcome to the sound-noise wiki!
+Welcome to sound-noise!
+
+some videos:
+* editing 
+
+* cleaning
+
+* mixing
